@@ -46,6 +46,7 @@ This page distributes the insights, data, Stata and R code, and techniques to el
 | **[EOM Backcasted Oil Prices](https://github.com/SSEconomics/backcasted-crude-oil-prices)** | Since 1973 | WTI/Brent/RAC EOM and backcasted spot prices. |
 | **[Daily CPI Interpolation](https://github.com/SSEconomics/daily-cpi)** | Daily CPI | Interpolated daily CPI to construct real daily prices. Includes Stata and R code. |
 
+> **Data Alert (Dec 2026):** EIA/FRED daily crude oil spot prices (`RBRTE`/`DCOILBRENTEU` and `RWTC`/`DCOILWTICO`) are missing 890 and 743 historical trading days after EIA's Sept 16, 2026 update. See [`eia-daily-oil-spot-audit`](https://github.com/SSEconomics/eia-daily-oil-spot-audit) for the audit and ALFRED recovery script.
 
 ### ⏱️ Real-time Period-Average Datasets
 *Backtest forecasts using only the information actually available at each point in time.*
