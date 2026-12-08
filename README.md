@@ -2,7 +2,7 @@
 
 **Associate Professor of Economics** | Forecasting • Structural Modelling • Macroeconomics
 
-> **Start here:** 📐 [Random-walk cheat sheet](https://github.com/SSEconomics/rw-cheatsheet) · 💻 [MIDAS for Stata](https://github.com/SSEconomics/bumidas-stata) · 📺 [YouTube](https://youtube.com/@ssnudden) · 🌐 [Research](https://stephensnudden.com/)
+> **Start here:** 📐 [Random-walk cheat sheet](https://github.com/SSEconomics/rw-cheatsheet) · 💻 [MIDAS for Stata](https://github.com/SSEconomics/bumidas-stata) · 📺 [YouTube](https://youtube.com/@ssnudden) · 🌐 [Research](https://stephensnudden.com/)  · ⚠️ [EIA daily oil data note](https://github.com/SSEconomics/eia-daily-oil-spot-audit)
 
 **Rethinking 50 Years of Empirical Macroeconomics**  
 Recent methodological advances reveal critical, overlooked biases in standard macroeconomic practices:
@@ -46,7 +46,11 @@ This page distributes the insights, data, Stata and R code, and techniques to el
 | **[EOM Backcasted Oil Prices](https://github.com/SSEconomics/backcasted-crude-oil-prices)** | Since 1973 | WTI/Brent/RAC EOM and backcasted spot prices. |
 | **[Daily CPI Interpolation](https://github.com/SSEconomics/daily-cpi)** | Daily CPI | Interpolated daily CPI to construct real daily prices. Includes Stata and R code. |
 
-> **Data Alert (Dec 2026):** EIA/FRED daily crude oil spot prices (`RBRTE`/`DCOILBRENTEU` and `RWTC`/`DCOILWTICO`) are missing 890 and 743 historical trading days after EIA's Sept 16, 2026 update. See [`eia-daily-oil-spot-audit`](https://github.com/SSEconomics/eia-daily-oil-spot-audit) for the audit and ALFRED recovery script.
+
+> [!WARNING]
+> **Data note, December 2026.** EIA and FRED daily oil spot prices are missing historical days since EIA's September 16, 2026 update: 890 for Brent, 743 for WTI, and more in nine petroleum product series, mostly from 1993 to 2006. Monthly averages, end-of-month prices, and returns built from the daily series are affected. EIA is aware and is looking into it.
+>
+> **[What is affected and how to get the complete history](https://github.com/SSEconomics/eia-daily-oil-spot-audit)**
 
 ### ⏱️ Real-time Period-Average Datasets
 *Backtest forecasts using only the information actually available at each point in time.*
