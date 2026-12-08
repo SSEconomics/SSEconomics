@@ -2,7 +2,7 @@
 
 **Associate Professor of Economics** | Forecasting • Structural Modelling • Macroeconomics
 
-> **Start here:** 📐 [Random-walk cheat sheet](https://github.com/SSEconomics/rw-cheatsheet) · 💻 [MIDAS for Stata](https://github.com/SSEconomics/bumidas-stata) · 📺 [YouTube](https://youtube.com/@ssnudden) · 🌐 [Research](https://stephensnudden.com/)  · ⚠️ [EIA daily oil data note](https://github.com/SSEconomics/eia-daily-oil-spot-audit)
+> **Start here:** 📐 [Random-walk cheat sheet](https://github.com/SSEconomics/rw-cheatsheet) · 💻 [MIDAS for Stata](https://github.com/SSEconomics/bumidas-stata) · ⚠️ [EIA daily oil data note](https://github.com/SSEconomics/eia-daily-oil-spot-audit)
 
 **Rethinking 50 Years of Empirical Macroeconomics**  
 Recent methodological advances reveal critical, overlooked biases in standard macroeconomic practices:
