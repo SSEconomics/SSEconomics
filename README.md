@@ -48,7 +48,7 @@ This page distributes the insights, data, Stata and R code, and techniques to el
 
 
 > [!WARNING]
-> **Data note, December 2026.** EIA and FRED daily oil spot prices are missing historical days since EIA's September 16, 2026 update: 890 for Brent, 743 for WTI, and more in nine petroleum product series, mostly from 1993 to 2006. Monthly averages, end-of-month prices, and returns built from the daily series are affected. EIA is aware and is looking into it.
+> **Data note, December 2026.** EIA and FRED daily spot prices are missing historical days since EIA's September 16, 2026 update: 9000+ days in ten series, mostly from 1993 to 2006. Monthly averages, end-of-month prices, and returns built from the daily series are affected. EIA is aware and is looking into it.
 >
 > **[What is affected and how to get the complete history](https://github.com/SSEconomics/eia-daily-oil-spot-audit)**
 
